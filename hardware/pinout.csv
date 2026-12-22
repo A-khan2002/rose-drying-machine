@@ -1,0 +1,25 @@
+Part,Part pin,Connect to,Name in code
+Outlet NTC 10k,middle,A0,PIN_NTC
+Outlet NTC 10k,10k top,5V,
+Outlet NTC 10k,NTC bottom,GND,
+16x2 LCD with I2C,VCC,5V,
+16x2 LCD with I2C,GND,GND,
+16x2 LCD with I2C,SDA,A4,
+16x2 LCD with I2C,SCL,A5,
+Buzzer,+,D7,PIN_BUZZ
+Buzzer,−,GND,
+Fan MOSFET,Gate (220 ohm),D6,PIN_FAN
+Fan MOSFET,Source,GND,
+Fan MOSFET,Drain,12 V fan −,
+Heater SSR / relay,IN +,D5,PIN_HEATER
+Heater SSR / relay,IN −,GND,
+Heater SSR / relay,OUT,heater circuit,
+Start / stop button,1,D4,PIN_BUTTON
+Start / stop button,2,GND,
+Door switch,1,D3,PIN_DOOR
+Door switch,2,GND,
+DHT22,DATA,D2,PIN_DHT
+DHT22,VCC,5V,
+DHT22,GND,GND,
+Arduino Nano,5V,5V,
+Arduino Nano,GND,GND,

@@ -1,0 +1,13 @@
+Part,Quantity
+Arduino Nano,1
+DHT22,1
+10k NTC (B 3950) and 10k resistor,1
+12 V PTC heater 50-100 W,1
+12 V fan 80-120 mm,1
+DC solid-state relay or relay module (active HIGH),1
+KSD301 85 °C normally-closed thermal switch,1
+"IRLZ44N MOSFET, 220 ohm, 10k, 1N4007",1
+16x2 LCD with I2C backpack,1
+"Push button, door micro-switch, buzzer",1
+"12 V 10 A supply, LM2596, fuse",1
+"Box 40 x 30 x 50 cm, foil, 4 mesh trays",1
