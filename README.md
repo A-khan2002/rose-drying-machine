@@ -6,7 +6,7 @@ Dries petals with gentle warm air. The Arduino runs warm-up, drying and cool-dow
 
 *Section drawing of the drying chamber.*
 
-**[Project page](https://a-khan2002.github.io/projects/rose-drying-machine/)** · Part of the [embedded projects collection](../README.md)
+**[Project page](https://a-khan2002.github.io/rose-drying-machine/)** · Part of the [embedded projects collection](https://github.com/A-khan2002/projects)
 
 > **Status:** The project notes report that the firmware compiles and its logic tests pass. It has **not yet been run on the finished hardware**, so check each output step by step.
 
